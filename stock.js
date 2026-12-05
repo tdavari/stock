@@ -30,6 +30,7 @@ $(document).ready(function () {
         { data: "status" },
         { data: "queue_market" },
         { data: "lock_chance" },
+        { data: "support_p" },
       ],
 
       columnDefs: [
